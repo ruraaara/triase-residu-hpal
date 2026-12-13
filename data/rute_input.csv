@@ -1,0 +1,10 @@
+rute,bahan,kg_per_t_min,kg_per_t_maks,jenis_karbon,fraksi_C_min,fraksi_C_maks,dasar
+A,NaOH,160,160,tidak ada,0,0,Christo: 0.16 kg/kg residu
+A,HCl,70,70,tidak ada,0,0,Christo: 0.07 kg/kg residu
+A,karbon biomassa kelapa,24,24,biogenik,0.71,0.90,Christo Tabel 3: karbon tetap 71.0%; batas atas arang IPCC 0.90
+B,CO (gas),27,180,fosil,0.4286,0.4286,"dihitung: stoikiometri hematit->magnetit (27 kg) s.d. + CaSO4 (60 kg), dikali 1-3 (asumsi); J. Chen tidak melaporkan massa sampel sehingga konsumsi CO tidak bisa dihitung dari aliran 0.10 L/min"
+C,batubara,200,200,fosil,0.62,0.70,Bana Tabel 1: karbon tetap 62.27% (batas bawah C total); batas atas 0.70 = asumsi (sebagian C dari zat terbang 15.45%)
+C,Na2CO3,200,200,fosil,0,0.1132,Bana: 20%; CO2 karbonat 0-100% terlepas (asumsi)
+D,arang PKS (sebagai C),154,154,biogenik,1,1,"dihitung: C:O molar 1 thd O dalam Fe2O3 pada Fe 47.8%; setara 195 kg arang PKS (karbon tetap 79.2%, Setiawan Tabel 1)"
+D,Na2CO3,60,60,fosil,0,0.1132,Setiawan: 6%; CO2 karbonat 0-100% terlepas (asumsi)
+E,H2SO4,1470,1470,tidak ada,0,0,"dihitung dari Y. Chen: 3 mol/L x 5 L/kg x 98 g/mol, tanpa daur ulang"

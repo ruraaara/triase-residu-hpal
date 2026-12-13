@@ -1,0 +1,19 @@
+parameter,simbol,min,tengah,maks,satuan,sumber,basis,status
+Volume residu skenario 1 (beroperasi),V1,57,57,57,Mt/tahun,"Earthworks 2026 (Emerman 2025): 7 pabrik HPAL beroperasi, rasio tailing:Ni 133:1 dari data PT HPL 2023",tidak disebut (Earthworks sendiri mencatat data perusahaan saling bertentangan); kadar air 8-36%,terverifikasi ke laporan (ringkasan hlm 2; teknis hlm 23-30)
+Volume residu skenario 2 (+ IMIP),V2,62.6,62.6,62.6,Mt/tahun,Earthworks 2026 (Labiro 2025): 7 pabrik + 2 pabrik IMIP,tidak disebut (Earthworks sendiri mencatat data perusahaan saling bertentangan); kadar air 8-36%,terverifikasi ke laporan (ringkasan hlm 2)
+Volume residu skenario 3 (+ berizin),V3,176,176,176,Mt/tahun,Earthworks 2026 (Emerman 2025): proyek beroperasi + berizin,tidak disebut (Earthworks sendiri mencatat data perusahaan saling bertentangan); kadar air 8-36%,terverifikasi ke laporan (teknis hlm 23-30)
+Kapasitas panas residu,cp,0.84,0.90,1.0,kJ/(kg K),NIST-JANAF Fe-030 (hematit): Cp rerata 25 C ke 500-1400 C = 0.84-0.90 kJ/(kg K); batas atas 1.0 untuk fase gipsum/silikat (asumsi),kering,sebagian bersumber
+Efisiensi termal tungku,eta,0.30,0.45,0.60,fraksi,"asumsi; cek silang: Christo menyebut rotary kiln 800 C 0.8-1.2 GJ/t, estimasi kita untuk rute A 1.2-2.3 GJ/t (lebih konservatif)",-,asumsi
+Faktor emisi bahan bakar,EF,54.3,76.1,100.0,kg CO2/GJ,IPCC 2006 Vol. 2 Bab 1 Tabel 1.4: gas alam 56.1 (54.3-58.3); batubara sub-bituminus 96.1 (92.8-100.0),-,terverifikasi ke dokumen
+Fraksi C batubara,fC_coal,0.62,0.66,0.70,fraksi,Bana Tabel 1: karbon tetap batubara 62.27%; batas atas asumsi,kering,sebagian bersumber
+Fraksi C biochar,fC_bio,0.71,0.80,0.90,fraksi,Christo Tabel 3: karbon tetap karbon biomassa kelapa 71.0%; Setiawan arang PKS 79.2%; IPCC arang 0.90,kering,bersumber
+CO2 karbonat terlepas,f_carb,0,0.5,1,fraksi,asumsi (batas bawah-atas),-,asumsi
+Kelebihan gas CO terhadap stoikiometri,x_CO,1,2,3,kali,asumsi,-,asumsi
+Rasio cairan:padatan TCLP,LS,20,20,20,L/kg,US EPA SW-846 Method 1311,-,metode
+Ketidakpastian relatif TCLP Cr6+,u_TCLP,0.20,0.20,0.20,fraksi,asumsi (ganti dengan ketidakpastian lab),-,asumsi
+Ketidakpastian relatif S,u_S,0.10,0.10,0.10,fraksi,asumsi (ganti dengan ketidakpastian lab),-,asumsi
+Ketidakpastian relatif Al2O3,u_Al,0.10,0.10,0.10,fraksi,asumsi,-,asumsi
+Ambang fase Fe-silikat (hipotesis),thr_sil,10,20,30,% berat,hipotesis tim; diuji sensitivitasnya,-,hipotesis
+Fe teoretis magnetit,Fe_mag,72.36,72.36,72.36,% Fe,stoikiometri Fe3O4,-,dihitung
+Kadar air tailing tersaring (basis kering = basah/(1+w)),w_tail,0.08,0.245,0.36,fraksi,Earthworks 2026 hlm 24 dan 31 (data PT HPL),-,terverifikasi; dipakai hanya jika volume ternyata basis basah
+Ambang TCLP Ni (PP 22/2021 Lamp. XI),TCLP_Ni,3.5,3.5,21,mg/L,"PP 22/2021 Lampiran XI: Nikel TCLP-A 21, TCLP-B 3.5",berat kering,terverifikasi ke lampiran
